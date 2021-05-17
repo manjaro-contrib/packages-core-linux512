@@ -15,7 +15,7 @@ _kernelname=-MANJARO
 _basekernel=5.12
 _basever=512
 pkgver=5.12.4
-pkgrel=1
+pkgrel=2
 arch=('x86_64')
 url="http://www.kernel.org/"
 license=('GPL2')
@@ -68,7 +68,7 @@ source=("https://www.kernel.org/pub/linux/kernel/v5.x/linux-${_basekernel}.tar.x
         )
 sha256sums=('7d0df6f2bf2384d68d0bd8e1fe3e071d64364dcdc6002e7b5c87c92d48fac366'
             '115306305ab793f87793884d36a8f7c69acba9f06f4947ef8002bb611b14d770'
-            '18f32b6be9c40d9534e64b55e3efdfdfcedf53669897149caaddae9cd7879f66'
+            'e30a961e6f34fc80dc6cacd0a78250eba2f3d8787fe6d1f4fbb4ea3a5c551792'
             'fc896e5b00fad732d937bfb7b0db41922ecdb3a488bc1c1b91b201e028eed866'
             '986f8d802f37b72a54256f0ab84da83cb229388d58c0b6750f7c770818a18421'
             'df5843818f1571841e1a8bdbe38d7f853d841f38de46d6a6a5765de089495578'
