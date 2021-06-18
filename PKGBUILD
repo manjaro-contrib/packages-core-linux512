@@ -14,8 +14,8 @@ pkgname=('linux512' 'linux512-headers')
 _kernelname=-MANJARO
 _basekernel=5.12
 _basever=512
-pkgver=5.12.11
-pkgrel=2
+pkgver=5.12.12
+pkgrel=1
 arch=('x86_64')
 url="http://www.kernel.org/"
 license=('GPL2')
@@ -69,8 +69,8 @@ source=("https://www.kernel.org/pub/linux/kernel/v5.x/linux-${_basekernel}.tar.x
         '0513-bootsplash.gitpatch'
         )
 sha256sums=('7d0df6f2bf2384d68d0bd8e1fe3e071d64364dcdc6002e7b5c87c92d48fac366'
-            '2f9bfb09efb00633ccf425b72c573329d62b6d140403682d1aa87db06de88f62'
-            'd6129e0f4fd16f5400da65d45097e2fe5b355a3eceb6225447d556f5124e33ba'
+            '742e13b424c618689734c3c41a14c5cda5a09d8546ed5b1433153d4619524dfe'
+            'bf06ed2ccd47080b2c72e1913867ebeb2df9e3e93384beff272c3f564dfac1f9'
             'fc896e5b00fad732d937bfb7b0db41922ecdb3a488bc1c1b91b201e028eed866'
             '986f8d802f37b72a54256f0ab84da83cb229388d58c0b6750f7c770818a18421'
             'df5843818f1571841e1a8bdbe38d7f853d841f38de46d6a6a5765de089495578'
