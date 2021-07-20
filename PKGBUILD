@@ -14,7 +14,7 @@ pkgname=('linux512' 'linux512-headers')
 _kernelname=-MANJARO
 _basekernel=5.12
 _basever=512
-pkgver=5.12.17
+pkgver=5.12.19
 pkgrel=1
 arch=('x86_64')
 url="https://www.kernel.org/"
@@ -69,8 +69,8 @@ source=("https://www.kernel.org/pub/linux/kernel/v5.x/linux-${_basekernel}.tar.x
         '0513-bootsplash.gitpatch'
         )
 sha256sums=('7d0df6f2bf2384d68d0bd8e1fe3e071d64364dcdc6002e7b5c87c92d48fac366'
-            'e334769a0947bdca5391168856d422e9f01bb485a7274bbde12c4481aec6036c'
-            '0f963225dfae69f6b7694d7b948783e49fe461d9839f31e06bbabe92c11a73a5'
+            'a41e4a4eb50c670a48f9c9bcc32ccb2195c02e3caa823a6aaed04537fdd8b73d'
+            '5b7b5b99df9d6e1b526e0c241bf749d18763454f99ef5a105f6b2ffd9ef239ce'
             'fc896e5b00fad732d937bfb7b0db41922ecdb3a488bc1c1b91b201e028eed866'
             '986f8d802f37b72a54256f0ab84da83cb229388d58c0b6750f7c770818a18421'
             'df5843818f1571841e1a8bdbe38d7f853d841f38de46d6a6a5765de089495578'
@@ -161,6 +161,7 @@ package_linux512() {
   depends=('coreutils' 'linux-firmware' 'kmod' 'mkinitcpio>=27')
   optdepends=('crda: to set the correct wireless channels of your country')
   provides=("linux=${pkgver}" VIRTUALBOX-GUEST-MODULES WIREGUARD-MODULE)
+  install=linux512.install
 
   cd "${srcdir}/linux-${_basekernel}"
 
